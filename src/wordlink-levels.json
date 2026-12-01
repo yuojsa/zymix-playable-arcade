@@ -1,0 +1,26 @@
+[
+  {
+    "sourceLevel": 22,
+    "board": "BOWL|BOWL:0:1:H BOW:0:1:V LOW:0:4:V OWL:2:0:H|LOB BLOW|none|"
+  },
+  {
+    "sourceLevel": 39,
+    "board": "LIGHT|LIGHT:1:0:H HI:0:1:V IT:0:4:V HIT:1:3:V|LIT GIT|none|"
+  },
+  {
+    "sourceLevel": 43,
+    "board": "CLOUD|CLOUD:2:0:H DO:1:2:V OLD:0:4:V LOUD:0:3:H|COLD COULD COL CUD COD CLOD|none|"
+  },
+  {
+    "sourceLevel": 53,
+    "board": "PHONE|PHONE:2:1:H HEN:2:2:V PEN:4:0:H HOP:0:1:V HOPE:0:1:H|ONE EON HONE OPEN HOE OPE NOPE PEON PONE|none|"
+  },
+  {
+    "sourceLevel": 55,
+    "board": "FRONT|FRONT:3:0:H FOR:3:0:V ROT:5:0:H FONT:2:2:V FORT:0:4:V TON:1:3:H|NOT TORN NOR TOR ORT|none|"
+  },
+  {
+    "sourceLevel": 118,
+    "board": "WRITE|WRITE:1:0:H TIE:0:2:V WET:0:4:V WIT:1:0:V TIRE:2:4:H WIRE:0:4:H|TWIER RITE TIER WEIR WERT WITE WRIT IRE|none|"
+  }
+]

@@ -6,13 +6,13 @@
 
 ## 关卡与来源
 
-Word Link Puzzle 复用 WordLinkPuzzlePlayableAd 已构建的 Cocos 三关、音乐、划词转盘和结算流程。其余游戏用 Canvas 或 DOM 重做短关卡；关卡布局、目标分数和时长针对浏览器试玩重新设计。视觉使用官方宣传图、原工程素材和轻量网页绘制的棋盘、车辆及按钮。主站和多数试玩采用英文，Word Link 保留既有中文关卡界面。
+Word Link Puzzle 复用 Cocos 场景、音乐和划词转盘，保留原试玩三关，并从主游戏关卡表选取六组词表扩为九关。其余 25 款各有三个递进关卡，使用 Canvas 或 DOM 实现，玩法参照原工程，关卡布局和目标针对浏览器重新设计。玩家可以选关、续玩和重试，下载按钮由玩家主动点击。主站和多数游戏采用英文，Word Link 保留原中文界面。
 
 | 试玩 | 参考工程 | 浏览器里的挑战 |
 | --- | --- | --- |
-| Pitch Rush | PitchRush | 观察守门员移动，瞄准射门 |
-| Puzzle Grid | Sudoku | 完成两盘 4×4 数独 |
-| Number Merge | Peak2048 | 在 4×4 棋盘滑动合成 16 |
+| Pitch Rush | PitchRush | 跑位传球、抢断和射门 |
+| Puzzle Grid | Sudoku | 4×4 入门和两盘 9×9 唯一解数独 |
+| Number Merge | Peak2048 | 从两个小数字开始，三个目标依次为 8、16 和 32 |
 | ZYBlock | TianJingGames/ZYBlock | 木块拼形清行 |
 | Sort Water Fix | CocosSortWaterFix | 分瓶倒水，按颜色归位 |
 | Dr. Screw | ZenScrew | 拆除露出的螺丝，逐层卸板 |
@@ -26,9 +26,9 @@ Word Link Puzzle 复用 WordLinkPuzzlePlayableAd 已构建的 Cocos 三关、音
 | Fish Rescue | FishyRescue | 调整鱼的朝向，选择畅通的水道放行 |
 | Press & Jump | JumpJump | 按住蓄力，松开跳到目标平台 |
 | Idle Tycoon | GlobalTycoon | 收取摊位收入并投资扩建 |
-| Word Link Puzzle | WordLinkPuzzle/WordLinkPuzzlePlayableAd | 连线拼词、限时填盘，共三关 |
+| Word Link Puzzle | WordLinkPuzzle/WordLinkPuzzlePlayableAd | 连线拼词、限时填盘，共九关 |
 | Woof Runner | Parkour | 切换跑道躲避障碍 |
-| Football One On One | FootballOneOnOne | 用低射或挑射突破防守 |
+| Football One On One | FootballOneOnOne | 跑动争球、跳跃避铲、低射或挑射 |
 | Prankbound | PrankBound | 把握时机跃过连续陷阱 |
 | TrioPaws | TrioPaws | 挑选露出的玩具凑三消除 |
 | Blox Blitz | BloxBlitz | 放置宝石方块清行 |
@@ -58,3 +58,5 @@ python3 -m http.server 8000
 - 运行 `node src/verify-site.cjs` 可检查首页、包体和全部试玩在手机横竖屏的加载。需要 Puppeteer 和 Chrome，可用 `CHROME_BIN` 指定浏览器。
 
 GitHub Pages 使用 main 分支根目录，整站无后端服务。
+
+首页动效包含精选封面揭幕、视差、卡片滚入和筛选重排。系统开启减少动态效果时会关闭装饰动画。可运行 `node src/verify-motion.cjs` 检查快速切换与减少动态效果模式。动作、益智和经营等关卡可分别运行 `src/verify-action.cjs`、`src/verify-puzzles.cjs` 和 `src/verify-studio.cjs` 进行浏览器回归。
