@@ -115,6 +115,7 @@ async function checkGame(browser, base, game, viewport) {
     } else {
       await page.waitForFunction(() => document.querySelector('#board button, #board canvas, #board svg, #board [role=button], #actions button'), { timeout: 3500 });
     }
+    if (!pathname.endsWith('/words.html')) await page.waitForSelector('#boot', { hidden: true });
     await page.evaluate(() => new Promise(requestAnimationFrame));
     const layout = await page.evaluate(() => ({
       width: document.documentElement.clientWidth,
@@ -132,6 +133,7 @@ async function checkGame(browser, base, game, viewport) {
     await Promise.all([page.waitForNavigation(), back.asElement().click()]);
     assert.equal(page.url(), base + 'index.html');
     await page.goBack({ waitUntil: 'load' });
+    if (!pathname.endsWith('/words.html')) await page.waitForSelector('#boot', { hidden: true });
     const button = await page.evaluateHandle(destination => [...document.querySelectorAll('a')].find(a => a.href === destination && a.getClientRects().length), download);
     cta.armed = true;
     await Promise.all([page.waitForNavigation({ timeout: 5000 }), button.asElement().click()]);

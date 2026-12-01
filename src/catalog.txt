@@ -1,26 +1,26 @@
-1|Pitch Rush|PitchRush|pitch|Run into space, pass to your teammate and shoot past the keeper.
-2|Puzzle Grid|Sudoku|sudoku|Fill each row, column and box with one of each number.
-3|Number Merge|Peak2048|numbers|Swipe to merge equal tiles and reach the target number.
+1|Pitch Rush|PitchRush|pitch|Pass, dribble and face the goal to shoot. Lead at the final whistle.
+2|Puzzle Grid|Sudoku|sudoku|Fill every row, column and 3×3 box with digits 1–9.
+3|Number Merge|Peak2048|numbers|Swipe to merge equal tiles. Keep your practice board and play on to 2048.
 4|ZYBlock|TianJingGames/ZYBlock|blocks|Choose a wooden shape and drag it onto the board. Fill rows or columns to clear space.
 5|Sort Water Fix|CocosSortWaterFix|water|Select a bottle, then pour onto the same color or into an empty bottle.
-6|Dr. Screw|ZenScrew|screws|Remove exposed screws to drop each plate.
-7|Sugar Trip|SugarCandy|sweets|Swap neighboring candies to make a line of three.
-8|Jelly Smash|SweetMatch|jelly|Swap neighboring jellies to make a line of three.
-9|Bay Exit Logic|ParkInc202x|parking|Tap a car to drive in its arrow direction. Clear the lot.
+6|Dr. Screw|ZenScrew|screws|Remove exposed screws and fill each case with three matching pins.
+7|Sugar Trip|SugarCandy|sweets|Swap neighboring sweets. Clear sugar, spread jam, then collect the target colors.
+8|Jelly Smash|SweetMatch|jelly|Match the target colors. Break biscuits by clearing an adjacent jelly.
+9|Bay Exit Logic|ParkInc202x|parking|Tap a car to drive forward, or swipe along its axis to reverse. Clear the lot.
 10|Falling Block|CDBlockBlast|blocks|Fit pieces together and complete lines before you run out of room.
-11|Yarn Match|YarnMatch|yarn|Choose a spool, then stitch the matching patches.
-12|Slim Fit Studio|SlimmingGym|gym|Merge matching equipment and deliver the requested upgrades.
+11|Yarn Match|YarnMatch|yarn|Tap exposed spools. Fill matching machines to stitch the picture.
+12|Slim Fit Studio|SlimmingGym|gym|Tap the supply case, merge matching equipment, and deliver the items on each order.
 13|Match My Sheep|SheepSheep|sheep|Pick exposed tiles. Three alike leave the tray.
-14|Fish Rescue|FishyRescue|fish|Swipe a fish toward open water. Clear a path around the reef.
-15|Press & Jump|JumpJump|charge|Hold to charge. Release in the landing zone.
-16|Idle Tycoon|GlobalTycoon|idle|Manage each shift: collect your takings and invest in your stalls.
+14|Fish Rescue|FishyRescue|fish|Turn a fish onto an open sand spot. Release it to swim past the others.
+15|Press & Jump|JumpJump|charge|Hold to charge and release to jump. Land in the center to double your streak.
+16|Idle Tycoon|GlobalTycoon|idle|Collect when a shop’s meter fills. Upgrade shops and hire clerks to collect automatically.
 17|Word Link Puzzle|WordLinkPuzzle|words|Trace words around the letter wheel.
-18|Woof Runner|Parkour|runner|Switch lanes to dodge the barriers.
-19|Football One On One|FootballOneOnOne|football|Run for the ball, evade the tackle and choose a low shot or a lob.
-21|Prankbound|PrankBound|prank|Jump the spikes and reach the door.
+18|Woof Runner|Parkour|runner|Swipe to change lanes, jump or slide. Dodge traffic and collect coins.
+19|Football One On One|FootballOneOnOne|football|Run to the ball, then kick or lob. First to three, or lead after 90 seconds.
+21|Prankbound|PrankBound|prank|Hold left or right and tap Jump with a second finger. Reach the door.
 22|TrioPaws|TrioPaws|pets|Collect three matching toys before the tray fills.
 32|Blox Blitz|BloxBlitz|blitz|Place the gem shapes to clear full rows and columns.
 33|Capybara Shuffle|CapybaraShuffle|capy|Send each swimmer out along its arrow.
 34|Mice in Line|MiceinLine|mice|Clear the path so each mouse can reach its hole.
-35|Alien Escape|ZOIEscape|alien|Jump onto each incoming block to reach the top.
-36|Tidy Mania|TidyMania|tidy|Choose items from the top of the pile and pack each order before the shelf fills.
+35|Alien Escape|ZOIEscape|alien|Jump onto each incoming block and climb to the exit.
+36|Tidy Mania|TidyMania|tidy|Pick uncovered objects for the two open orders. Five spare spaces hold unmatched items.

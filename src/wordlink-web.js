@@ -76,11 +76,10 @@ function configureWordLink(Game, Phase, extraLevels) {
     originalEnter.call(this,index);this.extrasFound=[];picker.value=String(index);save(index);
     if(location.hash)history.replaceState(null,'','#level-'+(index+1));
   };
-  prototype.onTrialInfo=function(){
-    if(this.popup.isOpen)return;
-    this.pause();
-    this.popup.show({title:'连线拼词',desc:'从一个字母划向下一个字母，拼出填字盘里的所有单词。每个字母块在同一个词里只能用一次。',primary:'继续游戏',onPrimary:()=>this.popup.hide(()=>this.resume())});
-  };
+  function download(){location.assign('https://www.zymix.ai/en/download/')}
+  prototype.onTrialInfo=download;
+  prototype.showHintExhausted=download;
+  prototype.openRegister=download;
   prototype.finishTrial=function(){
     this.phase=Phase.Ended;
     this.popup.show({title:'全部关卡通关！',desc:'已完成 '+this.data.length+' 关',info:'用时 '+this.formatTime(this.playSeconds),stars:true,primary:'从第一关再玩',secondary:'回到游戏列表',onPrimary:()=>switchLevel(0),onSecondary:()=>location.assign('../index.html')});

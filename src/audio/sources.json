@@ -1,0 +1,102 @@
+{
+  "Pitch Rush": {
+    "move": "PitchRush/PitchPushClient/assets/sound/point.mp3",
+    "win": "PitchRush/PitchPushClient/assets/sound/fireworks.mp3"
+  },
+  "Puzzle Grid": {
+    "move": "Sudoku/assets/resources/audio/place.mp3",
+    "win": "Sudoku/assets/resources/audio/win.mp3"
+  },
+  "Number Merge": {
+    "move": "Peak2048/assets/music/eliminate.mp3",
+    "win": "Peak2048/assets/music/game_success.mp3"
+  },
+  "ZYBlock": {
+    "move": "TianJingGames/ZYBlock/assets/resources/Base/Audio/put_down.mp3",
+    "win": "TianJingGames/ZYBlock/assets/resources/Base/Audio/pass_best_score.mp3"
+  },
+  "Sort Water Fix": {
+    "move": "CocosSortWaterFix/assets/game/audios/倒水1.mp3",
+    "win": "CocosSortWaterFix/assets/game/audios/胜利.mp3"
+  },
+  "Dr. Screw": {
+    "move": "ZenScrew/ZenScrewClient/assets/Bundles/bundle/Preload/Clips/pin_1.mp3",
+    "win": "ZenScrew/ZenScrewClient/assets/Bundles/bundle/Preload/Clips/complete_1.mp3"
+  },
+  "Sugar Trip": {
+    "move": "SugarCandy/Assets/SweetSugar/Audio/wav/Jelly_destroy.wav",
+    "win": "SugarCandy/Assets/SweetSugar/Audio/wav/Level_complete.wav"
+  },
+  "Jelly Smash": {
+    "move": "SweetMatch/SweetMatchClient/assets/audio/combo.mp3",
+    "win": "SweetMatch/SweetMatchClient/assets/audio/win.mp3"
+  },
+  "Bay Exit Logic": {
+    "move": "ParkInc202x/Assets/Project Data/Game/Audio/car_driving.wav",
+    "win": "ParkInc202x/Assets/Project Data/Game/Audio/finish.wav"
+  },
+  "Falling Block": {
+    "move": "CDBlockBlast/Assets/BlockPuzzleGameToolkit/Audio/stack.wav",
+    "win": "CDBlockBlast/Assets/BlockPuzzleGameToolkit/Audio/accrual.wav"
+  },
+  "Yarn Match": {
+    "move": "YarnMatch/assets/bundleYarnDressNew/yarnDressNew/res/sound/单个颜色绘制.mp3",
+    "win": "YarnMatch/assets/bundleYarnDressNew/yarnDressNew/res/sound/胜利.mp3"
+  },
+  "Slim Fit Studio": {
+    "move": "SlimmingGym/assets/ahead1/d1audio/compose1.mp3",
+    "win": "SlimmingGym/assets/ahead1/d1audio/task_done.mp3"
+  },
+  "Match My Sheep": {
+    "move": "SheepSheep/assets/resources/audio/sound/clickBlock.mp3",
+    "win": "SheepSheep/assets/resources/audio/sound/crush.mp3"
+  },
+  "Fish Rescue": {
+    "move": "FishyRescue/assets/resources/sound/game1_fish1.mp3",
+    "win": "FishyRescue/assets/resources/sound/game1_win.mp3"
+  },
+  "Press & Jump": {
+    "move": "JumpJump/assets/resources/sounds/score_1.mp3",
+    "win": "JumpJump/assets/resources/sounds/score_more.mp3"
+  },
+  "Idle Tycoon": {
+    "move": "GlobalTycoon/assets/audio/coin.mp3",
+    "win": "GlobalTycoon/assets/audio/task.mp3"
+  },
+  "Woof Runner": {
+    "move": "Parkour/ParkourClient/assets/ab/audios/item_coin.mp3",
+    "win": "Parkour/ParkourClient/assets/ab/audios/item_common.mp3"
+  },
+  "Football One On One": {
+    "move": "FootballOneOnOne/FootballOneOnOneClient/assets/bundles/Game/sound/足球碰撞球门.mp3",
+    "win": "FootballOneOnOne/FootballOneOnOneClient/assets/bundles/Game/sound/游戏胜利.mp3"
+  },
+  "Prankbound": {
+    "move": "PrankBound/assets/Music/跳跃音效.mp3",
+    "win": "PrankBound/assets/Music/胜利音效.mp3"
+  },
+  "TrioPaws": {
+    "move": "TrioPaws/assets/bundles/audio/点击.mp3",
+    "win": "TrioPaws/assets/bundles/audio/a通关成功.mp3"
+  },
+  "Blox Blitz": {
+    "move": "BloxBlitz/assets/SYYBlockPuzzlek1/resources/Audio/collect1.ogg",
+    "win": "BloxBlitz/assets/SYYBlockPuzzlek1/resources/Audio/travel_win_logo.ogg"
+  },
+  "Capybara Shuffle": {
+    "move": "CapybaraShuffle/assets/audio/orderout.mp3",
+    "win": "CapybaraShuffle/assets/audio/game_success.mp3"
+  },
+  "Mice in Line": {
+    "move": "MiceinLine/assets/audio/button_click.mp3",
+    "win": "MiceinLine/assets/audio/game_success.mp3"
+  },
+  "Alien Escape": {
+    "move": "ZOIEscape/assets/audios/sound/coin.wav",
+    "win": "ZOIEscape/assets/audios/sound/win.wav"
+  },
+  "Tidy Mania": {
+    "move": "TidyMania/assets/config/sound/itemFallBox.mp3",
+    "win": "TidyMania/assets/config/sound/finish_en.mp3"
+  }
+}

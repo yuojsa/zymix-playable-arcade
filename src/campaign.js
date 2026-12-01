@@ -33,7 +33,7 @@ picker.onchange = () => enterStage(Number(picker.value));
 updatePicker();
 writeProgress({stage:campaignLevel, completed});
 function finish(win = true) {
-  const dialog = document.querySelector('dialog');
+  const dialog = document.querySelector('#result-panel');
   if (dialog.open) return;
   board.inert = actions.inert = true;
   const primary = dialog.querySelector('#advance');
@@ -51,6 +51,10 @@ function finish(win = true) {
   replay.hidden = !win || next===campaignLevel;
   replay.onclick = () => enterStage(campaignLevel);
   dialog.oncancel = e => e.preventDefault();
+  [...dialog.querySelectorAll('.stage-track i')].forEach((mark,i)=>mark.classList.toggle('cleared',Boolean(completed & 1<<i)));
+  if(win)playGameSound('win');
   dialog.showModal();
 }
 document.querySelector('#restart-stage').onclick = () => enterStage(campaignLevel);
+
+installLevelShare(document.querySelector('#level-share'),()=>campaignLevel,'https://yuojsa.github.io/zymix-playable-arcade/games/'+PAGE_FILE);

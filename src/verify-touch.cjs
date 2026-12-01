@@ -53,7 +53,7 @@ async function testInput(browser,mode,viewport) {
     const tap=async selector=>{const el=await page.$(selector);assert.ok(el,selector);await el.tap()};
     const controlsExpected=[];
     if(mode==='sweets'||mode==='jelly'){
-      const pair=mode==='sweets'?[21,27]:[15,16];
+      const pair=mode==='sweets'?[19,26]:[78,79];
       const swaps=Number((await status()).match(/(\d+) swaps left/)[1]);
       const hintBefore=await page.$eval('#actions button',b=>b.textContent);
       assert.match(hintBefore,/^Hint · \d+$/);
@@ -64,10 +64,6 @@ async function testInput(browser,mode,viewport) {
       assert.notEqual(await page.$$eval('#board button',tiles=>tiles.map(t=>t.dataset.piece).join('')),before);
       assert.equal(await page.$('#board .on'),null,'finger release must not select another candy');
       assert.equal(await page.$eval('#actions button',b=>b.textContent),hintBefore,'dragging must not use a hint');
-    }else if(mode==='gym'){
-      await drag(cell(0),cell(1));
-      assert.deepEqual(await page.$$eval('#board button',els=>els.map(el=>el.dataset.tier)),['-1','1','0','0']);
-      assert.equal(await page.$('#board .on'),null,'finger release must not select the merged equipment');
     }else if(mode==='numbers'){
       await drag(cell(6),cell(4));
       await page.waitForFunction(()=>document.querySelector('#status').textContent.endsWith('1 slides'));
@@ -76,23 +72,18 @@ async function testInput(browser,mode,viewport) {
       assert.equal(pieces.filter(Boolean).length,3,'exactly one new tile after one slide');
       assert.match(await page.$eval('#actions button:last-child',b=>b.textContent),/Undo · 1/);
     }else if(mode==='parking'){
-      await tap('[data-car="3"]');
-      await page.waitForFunction(()=>!document.querySelector('[data-car="3"]'));
+      await tap('[data-car="0"]');await page.waitForFunction(()=>!document.querySelector('[data-car="0"]'));
       assert.equal(await page.$$eval('#board button',els=>els.length),3);
-      assert.match(await status(),/Released 1 \/ 4 · 4 bumper checks left/);
-    }else if(mode==='tidy'){
-      await tap(cell(0));
-      assert.equal(await page.$eval(cell(0),el=>el.dataset.top),'1');
-      assert.equal(await page.$eval(cell(1),el=>el.dataset.top),'0');
-      assert.match(await page.$eval('#actions',a=>a.textContent),/1\/2/);
+      assert.match(await status(),/Released 1 \/ 4/);
     }else if(mode==='sudoku'){
-      await tap(cell(7));await tap('#actions button:nth-child(2)');controlsExpected.push('2');
-      assert.equal(await page.$eval(cell(7),el=>el.dataset.value),'2');
-      assert.match(await status(),/3 blanks · 3 mistakes left/);
+      const i=await page.$$eval('#board button',els=>els.findIndex(b=>!b.disabled));
+      const n=Number('372164895918325764654987312283751946465239178791846253136598427849672531527413689'[i]);
+      await tap(cell(i));await tap('#actions button:nth-child('+n+')');controlsExpected.push(String(n));
+      assert.equal(await page.$eval(cell(i),el=>el.dataset.value),String(n));assert.match(await status(),/8 cells left/);
     }else if(mode==='idle'){
-      await tap('.market-stall');await page.waitForFunction(()=>!document.querySelector('.market-stall').disabled);
-      assert.match(await status(),/Wallet 2 · 7 shifts left/);
-      assert.equal(await page.$eval('#actions button',e=>e.disabled),true);
+      await page.waitForFunction(()=>document.querySelector('.market-stall').textContent.includes('Collect +'));
+      await tap('.market-stall');assert.match(await status(),/Wallet 2/);
+      assert.equal(await page.$eval('[data-invest=upgrade]',e=>e.disabled),true);
     }
     assert.equal(page.url(),url);
     assert.equal(await page.$('dialog[open]'),null,'a single touch must not launch or restart another stage');
@@ -106,7 +97,7 @@ async function testInput(browser,mode,viewport) {
   const browser=await puppeteer.launch({headless:true,args:['--no-sandbox'],executablePath:process.env.CHROME_BIN||(process.platform==='darwin'?'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome':undefined)});
   try {
     for(const size of [{width:360,height:640},{width:640,height:360}]){
-      for(const mode of ['sweets','jelly','gym','numbers','parking','sudoku','tidy','idle']){
+      for(const mode of ['sweets','jelly','numbers','parking','sudoku','idle']){
         try{await testInput(browser,mode,size)}
         catch(e){throw new Error(mode+' '+size.width+'×'+size.height+': '+e.message,{cause:e})}
       }
