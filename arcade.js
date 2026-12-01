@@ -24,7 +24,6 @@ function tune(index) {
     if (reveal) reveal.onfinish = () => old.remove();
     else old.remove();
   }
-  feature.style.setProperty('--feature-wash', ['#dcd4ff', '#f6dfb5', '#bbdeef'][selected]);
   const game = featured[selected];
   document.querySelector('#feature-title').textContent = game.title;
   document.querySelector('#feature-description').textContent = game.desc;
