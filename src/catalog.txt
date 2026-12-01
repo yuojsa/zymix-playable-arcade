@@ -1,0 +1,26 @@
+1|Pitch Rush|PitchRush|pitch|Beat the moving keeper. Pick a corner and shoot.
+2|Puzzle Grid|Sudoku|sudoku|Fill the blanks. Each row, column and box needs 1–4.
+3|Number Merge|Peak2048|numbers|Slide equal numbers together to make 16.
+4|ZYBlock|TianJingGames/ZYBlock|blocks|Fit the highlighted shape into the gaps to clear a line.
+5|Sort Water Fix|CocosSortWaterFix|water|Select a bottle, then pour onto the same color or into an empty bottle.
+6|Dr. Screw|ZenScrew|screws|Remove exposed screws to drop each plate.
+7|Sugar Trip|SugarCandy|sweets|Swap neighboring candies to make a line of three.
+8|Jelly Smash|SweetMatch|jelly|Swap neighboring jellies to make a line of three.
+9|Bay Exit Logic|ParkInc202x|parking|Tap a car to drive in its arrow direction. Clear the lot.
+10|Falling Block|CDBlockBlast|blocks|Place the piece to finish a row.
+11|Yarn Match|YarnMatch|yarn|Choose a spool, then stitch the matching patches.
+12|Slim Fit Studio|SlimmingGym|gym|Combine matching equipment to complete the studio upgrade.
+13|Match My Sheep|SheepSheep|sheep|Pick exposed tiles. Three alike leave the tray.
+14|Fish Rescue|FishyRescue|fish|Turn the fish, then release it into an open channel.
+15|Press & Jump|JumpJump|charge|Hold to charge. Release in the landing zone.
+16|Idle Tycoon|GlobalTycoon|idle|Collect stall income and reinvest to open the island café.
+17|Word Link Puzzle|WordLinkPuzzle|words|Trace words around the letter wheel.
+18|Woof Runner|Parkour|runner|Switch lanes to dodge the barriers.
+19|Football One On One|FootballOneOnOne|football|Shoot low or lob over the defender. Score twice.
+21|Prankbound|PrankBound|prank|Jump the spikes and reach the door.
+22|TrioPaws|TrioPaws|pets|Collect three matching toys before the tray fills.
+32|Blox Blitz|BloxBlitz|blitz|Fill the glowing row with the piece shown below.
+33|Capybara Shuffle|CapybaraShuffle|capy|Send each swimmer out along its arrow.
+34|Mice in Line|MiceinLine|mice|Clear the path so each mouse can reach its hole.
+35|Alien Escape|ZOIEscape|alien|Jump onto each incoming block to reach the top.
+36|Tidy Mania|TidyMania|tidy|Fill each packing order before the spare shelf fills.

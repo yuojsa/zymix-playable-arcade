@@ -1,0 +1,6 @@
+{
+  "name": "zymix-playable-arcade",
+  "private": true,
+  "scripts": {"build": "python3 src/build.py && python3 src/build_home.py"},
+  "devDependencies": {"esbuild": "0.25.12"}
+}
